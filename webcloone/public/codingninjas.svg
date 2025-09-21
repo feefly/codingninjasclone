@@ -1,0 +1,9 @@
+<svg width="152" height="28" viewBox="0 0 152 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="codingninjas">
+  <title>codingninjas</title>
+  <rect width="28" height="28" rx="14" fill="#FF7A1A"/>
+  <circle cx="14" cy="14" r="6" fill="#FFF"/>
+  <g fill="#1F2937" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-weight="700" font-size="18" letter-spacing="0.2">
+    <text x="36" y="20"><tspan fill="#111827">coding</tspan><tspan dx="6" fill="#FF7A1A">ninjas</tspan></text>
+  </g>
+</svg>
+
